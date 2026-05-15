@@ -1,0 +1,65 @@
+[2m2025-08-16T17:04:26.330762Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Failed to execute 'zebar'.
+
+Error: The operation was canceled by the user. (0x800704C7)
+[2m2025-08-16T17:06:04.589835Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Failed to execute 'zebar'.
+
+Error: The operation was canceled by the user. (0x800704C7)
+[2m2025-08-17T16:49:50.567207Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Failed to execute 'zebar'.
+
+Error: The operation was canceled by the user. (0x800704C7)
+[2m2025-08-17T16:53:13.798193Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m general.startup_commands: one or more required arguments were not provided
+ at line 5 column 21
+[2m2025-08-17T16:54:39.211867Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m general.startup_commands: invalid type: string "shell-exec", expected a sequence at line 5 column 21
+[2m2025-08-17T16:55:22.780249Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m general.startup_commands: invalid type: string "shell-exec", expected a sequence at line 5 column 21
+[2m2025-08-17T17:18:29.220375Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_rules[1].commands: unrecognized subcommand
+ at line 219 column 15
+[2m2025-08-18T15:59:32.183121Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[45].commands: unexpected argument found
+ at line 280 column 15
+[2m2025-08-18T16:00:38.564815Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Command doesn't have an ending `"`: '"rofi -show drun"'.
+[2m2025-08-18T16:14:02.114444Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Command doesn't have an ending `"`: '"C:\\Users\\nanda\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Perplexity.lnk"'.
+[2m2025-08-18T16:14:09.603263Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Command doesn't have an ending `"`: '"C:\\Users\\nanda\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Perplexity.lnk"'.
+[2m2025-08-18T16:28:49.975358Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[48].commands: unrecognized subcommand
+ at line 302 column 15
+[2m2025-08-18T16:29:12.200737Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[48].commands: unrecognized subcommand
+ at line 302 column 15
+[2m2025-08-18T16:38:19.960016Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Command doesn't have an ending `"`: '"rofi -show drun"'.
+[2m2025-08-18T16:41:31.612103Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2025-08-18T16:46:04.769740Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[48].commands: unrecognized subcommand
+ at line 294 column 15
+[2m2025-08-19T04:44:30.739648Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_effects.focused_window.border.enabled: invalid type: string "diabled", expected a boolean at line 47 column 16
+[2m2025-08-19T04:46:15.990537Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_effects.other_windows.transparency: Invalid decimal format. at line 74 column 7
+[2m2025-08-19T04:46:45.170815Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_effects.other_windows.transparency: Invalid decimal format. at line 74 column 7
+[2m2025-08-19T11:57:52.867161Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m general.startup_commands: unexpected argument found
+ at line 3 column 21
+[2m2025-08-19T11:58:14.809515Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m general.startup_commands: unexpected argument found
+ at line 3 column 21
+[2m2025-08-19T17:18:38.789912Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Failed to execute 'terminal'.
+
+Error: The operation was canceled by the user. (0x800704C7)
+[2m2025-10-09T07:37:28.299717Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2025-12-07T07:46:00.457816Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2025-12-07T07:52:11.304952Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2025-12-07T07:56:37.653857Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2025-12-16T15:04:15.132656Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2025-12-21T14:18:17.710517Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2025-12-21T14:18:24.956690Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_effects.focused_window.hide_title_bar: invalid type: string "enabled:true", expected struct HideTitleBarEffectConfig at line 67 column 21
+[2m2025-12-21T14:19:37.906436Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_effects.focused_window.hide_title_bar: invalid type: string "enabled:true", expected struct HideTitleBarEffectConfig at line 67 column 21
+[2m2025-12-21T14:22:14.368856Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2025-12-21T14:22:22.362197Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m did not find expected key at line 47 column 4, while parsing a block mapping at line 44 column 3
+[2m2025-12-21T14:26:45.478122Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2025-12-21T14:27:53.075377Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2025-12-21T14:31:57.347529Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m general.startup_commands: one or more required arguments were not provided
+ at line 5 column 21
+[2m2025-12-21T14:32:31.332810Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m general.config_reload_commands: one or more required arguments were not provided
+ at line 12 column 27
+[2m2025-12-21T14:32:35.879102Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m general.config_reload_commands: one or more required arguments were not provided
+ at line 12 column 27
+[2m2025-12-21T16:56:38.583025Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2026-01-20T14:33:17.881537Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2026-01-20T14:33:24.747492Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2026-01-20T15:09:19.331323Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2026-03-28T08:18:04.585613Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2026-04-06T17:49:00.394019Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[51].commands: invalid type: string "exec cmd.exe /c \"C:\\Users\\nanda\\scripts\\cp-setup.bat\"", expected a sequence at line 326 column 15
+[2m2026-04-06T17:49:24.652273Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[51].commands: invalid type: string "exec cmd.exe /c \"./cp-setup.bat\"", expected a sequence at line 326 column 15
+[2m2026-04-06T17:51:01.002236Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[51].commands: invalid type: string "shell-exec cmd.exe /c \"./cp-setup.bat\"", expected a sequence at line 326 column 15
+[2m2026-04-30T16:10:17.535126Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.

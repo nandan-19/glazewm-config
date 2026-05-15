@@ -1,0 +1,305 @@
+general:
+  # Launch Zebar with premium styling
+  startup_commands: ["shell-exec zebar"]
+
+  # Clean shutdown
+  shutdown_commands: ["shell-exec taskkill /IM zebar.exe /F"]
+
+  # Commands to run after config reload (like i3's exec_always)
+  config_reload_commands:
+    ["shell-exec taskkill /IM zebar.exe /F", "shell-exec zebar"]
+
+  # i3-like focus behavior
+  focus_follows_cursor: true
+
+  # i3-style workspace switching
+  toggle_workspace_on_refocus: true
+
+  cursor_jump:
+    enabled: true
+    trigger: "monitor_focus"
+
+  # Premium window hiding with smooth transitions
+  hide_method: "cloak"
+
+  # Clean taskbar like i3
+  show_all_in_taskbar: false
+
+gaps:
+  # Premium scaling with DPI
+  scale_with_dpi: true
+
+  # Premium gap sizing - modern and clean (similar to your i3 gaps)
+  inner_gap: "4px"
+
+  # Asymmetric gaps for premium look
+  outer_gap:
+    top: "44px
+    px" # Space for status bar
+    right: "4px"
+    bottom: "4px"
+    left: "4px"
+
+window_effects:
+  # Premium focused window styling
+  focused_window:
+    border:
+      enabled: false
+      color: "#5294E2" # Your i3 accent color
+
+    hide_title_bar:
+      enabled: true # Clean i3-like appearance
+
+    corner_style:
+      enabled: true
+      style: "small_rounded" # Modern premium look
+
+    transparency:
+      enabled: false # Matching your i3 config
+
+  # Unfocused windows with premium styling
+  other_windows:
+    border:
+      enabled: false
+      color: "#4C566A" # Your nord3 color
+
+    hide_title_bar:
+      enabled: true
+
+    corner_style:
+      enabled: true
+      style: "small_rounded"
+
+    transparency:
+      enabled: true
+      opacity: 0.9
+      
+  fullscreen:
+    border:
+      enabled: false
+    hide_title_bar:
+      enabled: true
+    corner_style:
+      enabled: false
+
+window_behavior:
+  # i3-style tiling by default
+  initial_state: "tiling"
+
+  state_defaults:
+    floating:
+      centered: true
+      shown_on_top: false
+
+    fullscreen:
+      maximized: false
+      shown_on_top: true
+     
+      
+      
+
+# i3-style workspaces (matching your config)
+workspaces:
+  - name: "1"
+  - name: "2"
+  - name: "3"
+  - name: "4"
+  - name: "5"
+  - name: "6"
+  - name: "7"
+  - name: "8"
+  - name: "9"
+  - name: "10"
+
+window_rules:
+  # Enhanced ignore rules
+  - commands: ["ignore"]
+    match:
+      - window_process: { equals: "zebar" }
+      - window_title: { regex: "[Pp]icture.in.[Pp]icture" }
+        window_class: { regex: "Chrome_WidgetWin_1|MozillaDialogClass" }
+      - window_process: { equals: "PowerToys" }
+        window_class: { regex: 'HwndWrapper\[PowerToys\.PowerAccent.*?\]' }
+      - window_process: { equals: "PowerToys" }
+        window_title: { regex: ".*? - Peek" }
+      - window_process: { equals: "Lively" }
+        window_class: { regex: "HwndWrapper" }
+
+  # i3-like floating rules (matching your config)
+  - commands: ["set-floating", "resize --width 400px --height 300px"]
+    match:
+      - window_process: { equals: "calc" }
+      - window_process: { equals: "Calculator" }
+
+  # Browser floating for certain windows
+  - commands: ["set-floating"]
+    match:
+      - window_title: { regex: "Developer Tools" }
+      - window_title: { regex: "Picture-in-Picture" }
+
+  # Media and utility apps floating
+  - commands: ["set-floating"]
+    match:
+      - window_process: { regex: "vlc|mpv|mpc" }
+      - window_class: { regex: "Pavucontrol|Lxappearance|File-roller" }
+
+binding_modes:
+  # Neovim-style resize mode
+  - name: "resize"
+    keybindings:
+      # Neovim navigation for resizing
+      - commands: ["resize --width -2%"]
+        bindings: ["h", "left"] # h = shrink width (left)
+      - commands: ["resize --height +2%"]
+        bindings: ["j", "down"] # j = grow height (down)
+      - commands: ["resize --height -2%"]
+        bindings: ["k", "up"] # k = shrink height (up)
+      - commands: ["resize --width +2%"]
+        bindings: ["l", "right"] # l = grow width (right)
+      # Exit resize mode
+      - commands: ["wm-disable-binding-mode --name resize"]
+        bindings: ["escape", "enter", "alt+r"]
+
+keybindings:
+  # === NEOVIM-STYLE NAVIGATION ===
+  # Focus windows with Neovim keys
+  - commands: ["focus --direction left"]
+    bindings: ["alt+h", "alt+left"] # h = left
+  - commands: ["focus --direction down"]
+    bindings: ["alt+j", "alt+down"] # j = down
+  - commands: ["focus --direction up"]
+    bindings: ["alt+k", "alt+up"] # k = up
+  - commands: ["focus --direction right"]
+    bindings: ["alt+l", "alt+right"] # l = right
+
+  # Move windows with Neovim keys
+  - commands: ["move --direction left"]
+    bindings: ["alt+shift+h", "alt+shift+left"] # H = move left
+  - commands: ["move --direction down"]
+    bindings: ["alt+shift+j", "alt+shift+down"] # J = move down
+  - commands: ["move --direction up"]
+    bindings: ["alt+shift+k", "alt+shift+up"] # K = move up
+  - commands: ["move --direction right"]
+    bindings: ["alt+shift+l", "alt+shift+right"] # L = move right
+
+  # i3-style splits (using different keys since h/j/k/l are for navigation)
+  - commands: ["toggle-tiling-direction"]
+    bindings: ["alt+backslash"] # horizontal split
+  - commands: ["toggle-tiling-direction"]
+    bindings: ["alt+v"] # vertical split
+
+  # i3-style window states
+  - commands: ["toggle-floating"]
+    bindings: ["alt+shift+space"]
+  - commands: ["toggle-fullscreen"]
+    bindings: ["alt+f"]
+  - commands: ["wm-cycle-focus"]
+    bindings: ["alt+space"]
+
+  # i3-style window management
+  - commands: ["close"]
+    bindings: ["alt+q"] # kill focused window
+
+  # === i3-STYLE RELOAD COMMANDS ===
+  # Reload configuration file (like i3's $mod+Shift+c reload)
+  - commands: ["wm-reload-config"]
+    bindings: ["alt+shift+c"]
+
+  # Restart GlazeWM in place (like i3's $mod+Shift+r restart)
+  - commands: ["wm-reload-config", "wm-redraw"]
+    bindings: ["alt+shift+r"]
+
+  # Exit GlazeWM (like i3's $mod+Shift+e exit)
+  - commands: ["wm-exit"]
+    bindings: ["alt+shift+e"]
+
+  # Force redraw all windows (additional reload command)
+  - commands: ["wm-redraw"]
+    bindings: ["alt+shift+w"]
+
+  # Toggle pause/resume WM (like i3's mode switch)
+  - commands: ["wm-toggle-pause"]
+    bindings: ["alt+shift+p"]
+
+  # Application launcher (like your rofi binding)
+  - commands: ['shell-exec "rofi -show drun"']
+    bindings: ["alt+d"]
+
+  # Terminal launcher (matching your kitty)
+  - commands: ["shell-exec wt"]
+    bindings: ["alt+enter"]
+
+  # Browser launcher (matching your brave binding)
+  - commands: ["shell-exec msedge"] # or 'shell-exec chrome' or 'shell-exec firefox'
+    bindings: ["alt+b"]
+
+  # Resize mode activation
+  - commands: ["wm-enable-binding-mode --name resize"]
+    bindings: ["alt+r"]
+
+  # i3-style workspace navigation
+  - commands: ["focus --workspace 1"]
+    bindings: ["alt+1"]
+  - commands: ["focus --workspace 2"]
+    bindings: ["alt+2"]
+  - commands: ["focus --workspace 3"]
+    bindings: ["alt+3"]
+  - commands: ["focus --workspace 4"]
+    bindings: ["alt+4"]
+  - commands: ["focus --workspace 5"]
+    bindings: ["alt+5"]
+  - commands: ["focus --workspace 6"]
+    bindings: ["alt+6"]
+  - commands: ["focus --workspace 7"]
+    bindings: ["alt+7"]
+  - commands: ["focus --workspace 8"]
+    bindings: ["alt+8"]
+  - commands: ["focus --workspace 9"]
+    bindings: ["alt+9"]
+  - commands: ["focus --workspace 10"]
+    bindings: ["alt+0"]
+
+  # i3-style workspace movement
+  - commands: ["move --workspace 1", "focus --workspace 1"]
+    bindings: ["alt+shift+1"]
+  - commands: ["move --workspace 2", "focus --workspace 2"]
+    bindings: ["alt+shift+2"]
+  - commands: ["move --workspace 3", "focus --workspace 3"]
+    bindings: ["alt+shift+3"]
+  - commands: ["move --workspace 4", "focus --workspace 4"]
+    bindings: ["alt+shift+4"]
+  - commands: ["move --workspace 5", "focus --workspace 5"]
+    bindings: ["alt+shift+5"]
+  - commands: ["move --workspace 6", "focus --workspace 6"]
+    bindings: ["alt+shift+6"]
+  - commands: ["move --workspace 7", "focus --workspace 7"]
+    bindings: ["alt+shift+7"]
+  - commands: ["move --workspace 8", "focus --workspace 8"]
+    bindings: ["alt+shift+8"]
+  - commands: ["move --workspace 9", "focus --workspace 9"]
+    bindings: ["alt+shift+9"]
+  - commands: ["move --workspace 10", "focus --workspace 10"]
+    bindings: ["alt+shift+0"]
+
+  # Gap controls (like your i3 gap bindings)
+  - commands: ['shell-exec echo "Gap increase not directly supported"']
+    bindings: ["alt+plus"]
+  - commands: ['shell-exec echo "Gap decrease not directly supported"']
+    bindings: ["alt+minus"]
+
+  # # Focus parent (i3-style) - moved to 'a' since 'h' is now left navigation
+  # - commands: ['focus --parent']
+  #   bindings: ['alt+a']
+
+  # Layout controls (matching i3 layout commands)
+  - commands: ["wm-cycle-focus"] # Approximate layout toggle
+    bindings: ["alt+e"]
+
+  # Screenshot support (if you have screenshot tools installed)
+  - commands: ['shell-exec "snippingtool"']
+    bindings: ["alt+shift+s"]
+
+  - commands: ["shell-exec chrome"]
+    bindings: ["alt+b"]
+  
+  
